@@ -1,0 +1,49 @@
+
+:root{
+    --c1: #424874;
+    --c2: #2e3b51;
+    --c3: #e4eeff;
+    --c4: #c8dcff;
+    --c5: #ffffff;
+    --c6: #211832;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(300deg, var(--c1), var(--c3), var(--c5)) 0% 0% / 180% 180%;
+    animation: 10s ease 0s infinite normal none running gradient-animation;
+}
+.container{
+    background-color: var(--c4);
+    padding: 24px;
+    border-radius: 8px;
+}
+.container > h1{
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--c1);
+}
+.container > p {
+    font-weight: 500;
+    font-size: 16px;
+}
